@@ -2,7 +2,7 @@
 
 **Data Engineer** · Multi-cloud data pipelines · Bangkok 🇹🇭
 
-B.Eng. in Information & Communication Engineering (International Program), Chulalongkorn University (GPAX 3.54). I build production-style data platforms — streaming + batch, Kimball warehousing, and quality-first ELT — across **AWS, GCP, and Azure**.
+B.Eng. in Information & Communication Engineering (International Program), Chulalongkorn University (GPAX 3.57). I build production-style data platforms — streaming + batch, Kimball warehousing, and quality-first ELT — across **AWS, GCP, and Azure**.
 
 Currently targeting a Data Engineer role. Three engineering internships and two end-to-end pipeline projects below.
 
